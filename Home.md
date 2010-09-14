@@ -1,0 +1,1 @@
+Welcome to the freeciv-web wiki!
