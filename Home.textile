@@ -1,3 +1,7 @@
-Welcome to the Freeciv.net wiki! This is a screenshot of Freeciv.net in action:
+Welcome to the Freeciv.net wiki! 
+
+You can "play Freeciv.net here":http://www.freeciv.net/
+
+This is a screenshot of Freeciv.net in action:
 
 !http://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Freeciv-net-screenshot-2010-02-14.png/800px-Freeciv-net-screenshot-2010-02-14.png!
