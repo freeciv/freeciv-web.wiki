@@ -8,7 +8,7 @@ by multiple people. This should be a good thing for the project, making it less 
 
 I'll help anyone setup and install Freeciv.net on their servers if they are interested!
 
-Andreas
+"@andreasrosdal":http://www.twitter.com/andreasrosdal
 
 
 !http://upload.wikimedia.org/wikipedia/en/thumb/e/ee/Freeciv-net-screenshot-2011-06-23.png/800px-Freeciv-net-screenshot-2011-06-23.png!
