@@ -1,4 +1,5 @@
-Hello! The Freeciv.net project is now looking for people to host game-servers.
+*Hello! The Freeciv.net project is now looking for people to host game-servers.*
+
 Do *_you_* want to host a Freeciv.net server? Do you want to help the Freeciv.net project?
 What could be better than letting gamers use your spare server-boxes to build their great civilizations?
 
