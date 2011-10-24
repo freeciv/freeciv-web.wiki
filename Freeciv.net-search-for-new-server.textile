@@ -6,7 +6,7 @@ The previous Freeciv.net server was shutdown. The project is now going from a si
 by one individual (Andreas), to a more de-centralized model where multiple servers can be hosted
 by multiple people. This should be a good thing for the project, making it less dependent upon a single person.
 
-I'll help anyone setup and install Freeciv.net on their servers if they are interested!
+I'll help anyone setup and install Freeciv.net on their servers if they are interested! All you need is a server running Linux, and your own domain name.
 
 "@andreasrosdal":http://www.twitter.com/andreasrosdal
 
