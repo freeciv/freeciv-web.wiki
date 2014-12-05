@@ -2,6 +2,3 @@ Welcome to the Freeciv-web wiki!
 
 You can "play Freeciv-web here":http://play.freeciv.org/
 
-This is a screenshot of Freeciv-web in action:
-
-!https://raw.githubusercontent.com/freeciv/freeciv-web/master/freeciv-logos/freeciv-web-screenshot-2014.png!
