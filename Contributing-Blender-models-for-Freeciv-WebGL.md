@@ -11,8 +11,13 @@ If you want to improve a [Blender](https://www.blender.org/) 3D model in the gam
 The existing Blender models can be found here:
 https://github.com/freeciv/freeciv-web/tree/develop/blender
 
+
 ## Submitting Blender models
 If you have created a new Blender model, please submit it by attaching the file to a new issue here on Github:
 https://github.com/freeciv/freeciv-web/issues/new
 
 You can also get feedback or help on the [forum](http://forum.freeciv.org/f/viewforum.php?f=24).
+
+## The Settlers model in Blender
+Even the Settlers blender model could be greatly improved!
+![](https://raw.githubusercontent.com/freeciv/freeciv-web/develop/blender/blender-settlers-example.png)
