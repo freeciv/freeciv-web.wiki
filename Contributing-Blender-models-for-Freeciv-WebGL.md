@@ -18,7 +18,7 @@ https://github.com/freeciv/freeciv-web/issues/new
 
 You can also get feedback or help on the [forum](http://forum.freeciv.org/f/viewforum.php?f=24).
 
-## Editing 3D model in Blender
+## Editing the 3D model in Blender
 For example, even the Settlers blender model could be greatly improved!
 ![](https://raw.githubusercontent.com/freeciv/freeciv-web/develop/blender/blender-settlers-example.png)
 
