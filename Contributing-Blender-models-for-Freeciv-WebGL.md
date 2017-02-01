@@ -18,6 +18,9 @@ https://github.com/freeciv/freeciv-web/issues/new
 
 You can also get feedback or help on the [forum](http://forum.freeciv.org/f/viewforum.php?f=24).
 
-## The Settlers model in Blender
-Even the Settlers blender model could be greatly improved!
+## Editing 3D model in Blender
+For example, even the Settlers blender model could be greatly improved!
 ![](https://raw.githubusercontent.com/freeciv/freeciv-web/develop/blender/blender-settlers-example.png)
+
+## Some advice
+* Keep the file-size of the model reasonably small (less than 2MB), since the game will be played in a web-browser and downloaded over the Internet.
