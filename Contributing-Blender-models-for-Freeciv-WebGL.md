@@ -3,7 +3,7 @@
 ## Help improve Freeciv WebGL by creating improved 3D models
 [Freeciv WebGL 3D](https://play.freeciv.org/) is an open source strategy game playable in a web-browser. The game is free for all to play, and everyone is welcome to improve the game. We need help from artists and designers to improve the 3D models in the 3D WebGL version and hope that you want to help improve the game! If you are an experienced Blender artist or still learning Blender, this can give you a nice little project to contribute graphics to a popular open source game used by lots of people around the world!
 
-Freeciv-web has a AGPL open source license, and the Blender models can have either a AGPL license or be in public domain.
+Freeciv-web has a [AGPL](https://www.gnu.org/licenses/agpl-3.0.en.html) open source license, and the Blender models can have either a AGPL license or be in public domain.
 
 ## How can you improve a Blender 3D model?
 If you want to improve a [Blender](https://www.blender.org/) 3D model in the game, then you can download an existing blender file, make your improvements to the Blender 3D model, then submit the updated Blender model by attaching it to a new issue here on Github. We suggest you play-test the game on [play.freeciv.org](https://play.freeciv.org/) to see the models in-game and decide which 3D model to improve.
