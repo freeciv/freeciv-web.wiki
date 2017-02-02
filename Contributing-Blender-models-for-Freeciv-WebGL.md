@@ -24,3 +24,4 @@ For example, even the Settlers blender model could be greatly improved!
 
 ## Some advice
 * Keep the file-size of the model reasonably small (less than 2MB), since the game will be played in a web-browser and downloaded over the Internet.
+* The goal is to make the game look better! Add some textures to the models. Try making a model easier to recognize. Have fun!
