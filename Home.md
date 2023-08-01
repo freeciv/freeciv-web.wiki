@@ -1,5 +1,7 @@
 Welcome to the Freeciv-web wiki!
 
+Freeciv-web is an Open Source strategy game implemented in HTML5 and WebGL, which can be played online against other players, or in single player mode against AI opponents.
+
 # Play
 
 You can currently [play Freeciv-web here](https://freecivweb.org/).
@@ -10,7 +12,7 @@ That's the most popular one, but it's also possible to play on these websites:
 * https://fcw.movingborders.es/ (This site was created to play non-longturn games while it wasn't possible at https://freecivweb.org/<sup>[[1]](#1)</sup>).
 
 # Contribute
-Thank you for your interest in contributing to Freeciv-web! You can check for features to add [in TODO](https://github.com/freeciv/freeciv-web/blob/develop/doc/TODO), and issues reported by other community members [in issues](https://github.com/freeciv/freeciv-web/issues). Feel free to report your own issues too. But plesase read the guidelines below first.
+Thank you for your interest in contributing to Freeciv-web! You can check for features to add [in TODO](https://github.com/freeciv/freeciv-web/blob/develop/doc/TODO), and issues reported by other community members [in issues](https://github.com/freeciv/freeciv-web/issues). Feel free to report your own issues too. [You can also contribute with 3d models.](https://github.com/freeciv/freeciv-web/wiki/Contributing-Blender-models-for-Freeciv-WebGL) But please read the guidelines below first.
 
 ## Getting Started
 Freeciv is an open source project where contributions from the open source community is encouraged. There are multiple versions of Freeciv-web, and Freeciv-web can be hosted on multiple server instances. To get involved in one of these Freeciv-web instances, you may either contribute directly to the github.com/freeciv/freeciv-web repository by submitting a pull-request there, or contact one of the fork projects of Freeciv-web on GitHub, IRC, e-mailing lists, Discord or similar.<sup>[[2]](#2)</sup>
@@ -41,6 +43,6 @@ We need to recognize that there are multiple competing Freeciv-web servers, and 
 
 This page was last updated on 1 of August 2023.
 
-[1] <a name="1"></a>Castañeda, M. (2020) Open source turn-based strategy game, Freeciv-web. Available at: https://fcw.movingborders.es/ (Accessed: 01 August 2023).\
+[1] <a name="1"></a>Castañeda, M. (2017) Open source turn-based strategy game, Freeciv-web. Available at: https://fcw.movingborders.es/ (Accessed: 01 August 2023).\
 \
-[2] <a name="2"></a>zekoz (2023) Contributing to freeciv-web, GitHub. Edited by S. Kvilhaugsvik, M. Lindqvist, and A. Rosdal. Available at: https://github.com/freeciv/freeciv-web/blob/develop/doc/CONTRIBUTING.md (Accessed: 01 August 2023). 
+[2] <a name="2"></a>zekoz (2018) Contributing to freeciv-web, GitHub. Edited by S. Kvilhaugsvik, M. Lindqvist, and A. Rosdal. Available at: https://github.com/freeciv/freeciv-web/blob/develop/doc/CONTRIBUTING.md (Accessed: 01 August 2023). 
