@@ -1,4 +1,0 @@
-Welcome to the Freeciv-web wiki! 
-
-You can currently "play Freeciv-web here":https://freecivweb.org/
-
