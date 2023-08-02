@@ -2,6 +2,8 @@ Welcome to the Freeciv-web wiki!
 
 Freeciv-web is an Open Source strategy game implemented in HTML5 and WebGL, which can be played online against other players, or in single player mode against AI opponents.
 
+This wiki is about the repository, like an extended README <sup>[[Needs discussion]](../Home.Talk)</sup>. To see the game's wiki, go [here](https://freeciv.fandom.com/wiki/Main_Page).
+
 # Play
 
 There are several Freeciv servers:
