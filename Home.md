@@ -42,7 +42,7 @@ We need to recognize that there are multiple competing Freeciv-web servers, and 
 
 # Sources and notes
 
-This page was last updated on 1 of August 2023.
+This page was last updated on 2 of August 2023.
 
 [1] <a name="1"></a>Castañeda, M. (2017) Open source turn-based strategy game, Freeciv-web. Available at: https://fcw.movingborders.es/ (Accessed: 01 August 2023).\
 \
