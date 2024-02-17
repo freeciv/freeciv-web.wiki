@@ -9,8 +9,7 @@ This wiki is about the repository, like an extended README <sup>[[Needs discussi
 There are several Freeciv servers:
 * You can currently [play Freeciv-web here](https://freecivweb.org/) (Most popular server, 2D only). Last commit: 2021
 * https://fciv.net/ Freeciv 3D (Focused on 3D). Last commit: 2024
-* https://www.tacticsandtriumph.com/ (Both 2D and 3D) Last commmit: 2022 (Could not be accessed at 11/12/2023)
-* https://fcw.movingborders.es/ (Both 2D and 3D) Last commit: 2020 (This site was created to play non-longturn games while it wasn't possible at https://freecivweb.org/<sup>[[1]](#1)</sup>).
+* https://fcw.movingborders.es/ (Both 2D and 3D) Last commit: 2020 
 
 # Contribute
 Thank you for your interest in contributing to Freeciv-web! You can check for features to add [in TODO](https://github.com/freeciv/freeciv-web/blob/develop/doc/TODO), and issues reported by other community members [in issues](https://github.com/freeciv/freeciv-web/issues). Feel free to report your own issues too. [You can also contribute with 3d models.](https://github.com/freeciv/freeciv-web/wiki/Contributing-Blender-models-for-Freeciv-WebGL) But please read the guidelines below first.
